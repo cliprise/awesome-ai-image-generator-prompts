@@ -26,6 +26,16 @@ This repository is designed for people searching for better ways to create, edit
 
 ---
 
+<!-- CLIPRISE_LINKING_START -->
+## Related Cliprise GitHub resources
+
+- [Best AI image generator resources](https://github.com/cliprise/best-ai-image-generator-resources) - tested rankings, use-case fit, and editing paths for AI image generation.
+- [Awesome GPT Image 2 prompts](https://github.com/cliprise/awesome-gpt-image-2-prompts) - OpenAI GPT Image style prompts, text, and layout-sensitive ideas.
+- [Awesome Nano Banana Pro prompts](https://github.com/cliprise/awesome-nano-banana-pro-prompts) - Gemini 3 Pro Image class prompts, text, and layout-heavy use cases.
+- [Awesome text-to-image AI prompts](https://github.com/cliprise/awesome-text-to-image-ai-prompts) - structured text-to-image briefs and SEO-aware prompt patterns.
+- [Awesome AI product photography prompts](https://github.com/cliprise/awesome-ai-product-photography-prompts) - catalog, PDP, and marketplace still image prompt paths.
+<!-- CLIPRISE_LINKING_END -->
+
 ## What this repository is
 
 This repository is a curated guide for people who want to create better images with AI.

@@ -8,6 +8,18 @@ This repository is designed for people searching for better ways to create, edit
 
 ---
 
+<!-- CLIPRISE_PRODUCTION_LIBRARY_START -->
+## From prompt ideas to reusable visual assets
+
+Build a small set of approved references before generating multiple variations. Record visual constraints, inspect each image for factual or identity errors and preserve editable assets. The companion workflow library includes structured briefs and targeted repair techniques.
+
+- [Creative brief template](https://github.com/cliprise/cliprise-ai-workflows/blob/main/templates/creative-brief.md) — Set deliverables, reference roles and approval criteria.
+- [Image editing and inpainting](https://github.com/cliprise/cliprise-ai-workflows/blob/main/workflows/image-editing-and-inpainting.md) — Repair specific regions while protecting approved details.
+- [AI advertising creative testing](https://github.com/cliprise/cliprise-ai-workflows/blob/main/workflows/ai-ad-creative-testing.md) — Create meaningful creative hypotheses rather than random variations.
+
+[Browse the complete creative production library](https://github.com/cliprise/cliprise-ai-workflows).
+<!-- CLIPRISE_PRODUCTION_LIBRARY_END -->
+
 ## Quick links
 
 | Goal | Cliprise resource |

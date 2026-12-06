@@ -944,6 +944,13 @@ Improve the product photo by making the background cleaner and brighter while pr
 - should text/logos be preserved?
 - should the result be suitable for e-commerce, social, print or video?
 
+### Check a batch edit before uploading photos
+
+Write down the only permitted change, such as removing paper offcuts near a carton. Keep the carton shape, label and shadow untouched. Confirm the model accepts reference-image editing at the target size and crop. Then estimate the entire batch and get approval before you upload the original photos.
+
+For example, a read-only check of the [Giky API pricing catalog](https://gikyapi.com/api/catalog) on December 6, 2026 matched revision 2 for a synthetic Seedream 5 Lite image edit at 2K and 3:2. It estimated USD 0.039286 per image and rejected a missing reference and an unsupported resolution. You can check the request shape with a placeholder URL. That check does not verify an asset or produce an edited image. Read the current price before submitting a job.
+
+
 Useful links:
 
 - [Pro Image Editor](https://www.cliprise.app/features/pro-image-editor)

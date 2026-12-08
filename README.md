@@ -674,6 +674,9 @@ Create an original [genre] artwork of [subject], [environment], [mood], [lightin
 ```text
 A realistic product photo of [product] on [surface], [background], [lighting], [camera angle], [commercial style], high detail, no text, no distorted logo, no extra objects.
 ```
+### Spreadsheet batch prompts
+
+[Bulk AI Image Prompt CSV Templates](https://github.com/glydzlz/bulk-ai-image-prompt-csv-templates) provides MIT-licensed batches for product scenes, apparel edits, ads and game icons. Use the prompt column to run one image task per row.
 
 ### AI thumbnail prompt
 
